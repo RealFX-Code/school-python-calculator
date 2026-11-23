@@ -8,8 +8,9 @@ Simple CLI calculator!
     - `/`
     - `*`
     - `**`
+    - `%`
 
 ## Current level
 
-This assignment has many levels to make, Currently level 1.
+This assignment has many levels to make, Currently level 2.
 
