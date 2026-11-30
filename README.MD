@@ -10,7 +10,4 @@ Simple CLI calculator!
     - `**`
     - `%`
 
-## Current level
-
-This assignment has many levels to make, Currently level 2.
 
